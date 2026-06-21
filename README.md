@@ -18,7 +18,7 @@ Simple RESTFul API for managing blog posts resource
 ## Tech Stacks
 
 - Standard Java Library (JDK 25)
-- Spring Boot v4.0.6 with the following dependencies:
+- Spring Boot v4.1.0 with the following dependencies:
     - spring-boot-starter-webmvc
     - spring-boot-starter-data-jpa & mysql-connector-j
     - spring-boot-starter-validation
